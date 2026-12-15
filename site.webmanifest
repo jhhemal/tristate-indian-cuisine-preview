@@ -1,0 +1,25 @@
+{
+  "name": "TriState Indian Cuisine",
+  "short_name": "TriState",
+  "start_url": "/tristate-indian-cuisine-preview/",
+  "display": "browser",
+  "background_color": "#15153A",
+  "theme_color": "#15153A",
+  "icons": [
+    {
+      "src": "/tristate-indian-cuisine-preview/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/tristate-indian-cuisine-preview/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/tristate-indian-cuisine-preview/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
